@@ -7,12 +7,16 @@
 
 ### Configure discovery
 ```
+network.host: _gce_
+
 cloud:
   gce:
       project_id: <your-google-project-id>
       zone: <your-zone>
 discovery:
       type: gce
+      gce:
+          tags: es
 ```
 
 
