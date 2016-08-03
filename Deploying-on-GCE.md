@@ -5,6 +5,16 @@
 ### Installation
 `bin/plugin install cloud-gce`
 
+### Configure discovery
+```
+cloud:
+  gce:
+      project_id: <your-google-project-id>
+      zone: <your-zone>
+discovery:
+      type: gce
+```
+
 
 ## Refenece
 * [GCE cloud plugin](https://www.elastic.co/guide/en/elasticsearch/plugins/2.3/cloud-gce.html)
