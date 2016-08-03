@@ -28,7 +28,7 @@ discovery.gce: TRACE      # change log level for detail information
 ## Create Instance or Template
 * Ensure flag `compute-rw` is set under API access [scope](https://cloud.google.com/sdk/gcloud/reference/compute/instances/create#--scopes) setting
 
-<img src="https://drive.google.com/uc?id=0B78KhWqVkVmtMGdnakpwdlFJTzA" width=200 />
+  <img src="https://drive.google.com/uc?id=0B78KhWqVkVmtMGdnakpwdlFJTzA" width=100 />
 
 
 ## Refenece
