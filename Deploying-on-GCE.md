@@ -1,7 +1,7 @@
 ## Overview
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtYURweEFEOWlWV0U)
 
-## Install GCE plugin
+## Install Cloud GCE plugin
 
 
 ## Refenece
