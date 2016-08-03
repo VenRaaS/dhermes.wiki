@@ -6,6 +6,7 @@
 `bin/plugin install cloud-gce`
 
 ### Configure discovery
+conf\elasticsearch.yml
 ```
 network.host: _gce_
 
@@ -17,6 +18,11 @@ discovery:
       type: gce
       gce:
           tags: es        # filter by GCE tag
+```
+
+conf/logging.yml
+```
+discovery.gce: TRACE
 ```
 
 
