@@ -17,7 +17,7 @@ cloud:
 discovery:
       type: gce
       gce:
-          tags: es        # filter by GCE tag
+          tags: es        # filter by GCE tags
 ```
 
 conf/logging.yml
