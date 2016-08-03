@@ -2,6 +2,8 @@
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtYURweEFEOWlWV0U)
 
 ## Install Cloud GCE plugin
+### Installation
+`bin/plugin install cloud-gce`
 
 
 ## Refenece
