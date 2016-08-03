@@ -22,7 +22,7 @@ discovery:
 
 conf/logging.yml
 ```
-discovery.gce: TRACE
+discovery.gce: TRACE      # change log level for detail information
 ```
 
 
