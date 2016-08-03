@@ -26,7 +26,7 @@ discovery.gce: TRACE      # change log level for detail information
 ```
 
 ## Create Instance or Template
-* Ensure flag `compute-rw` is set under API access [scopes](https://cloud.google.com/sdk/gcloud/reference/compute/instances/create#--scopes) setting during [instance creation](https://cloud.google.com/compute/docs/access/create-enable-service-accounts-for-instances#using).
+* Ensure flag `compute-rw` is set under API access [scopes](https://cloud.google.com/sdk/gcloud/reference/compute/instances/create#--scopes) setting during the [instance creation](https://cloud.google.com/compute/docs/access/create-enable-service-accounts-for-instances#using).
 
   <img src="https://drive.google.com/uc?id=0B78KhWqVkVmtMGdnakpwdlFJTzA" width=100 />
 
