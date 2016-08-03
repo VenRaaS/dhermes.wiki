@@ -34,4 +34,4 @@ discovery.gce: TRACE      # change log level for detail information
 ## Refenece
 * [GCE cloud plugin](https://www.elastic.co/guide/en/elasticsearch/plugins/2.3/cloud-gce.html)
 * [GCE Discovery](https://www.elastic.co/guide/en/elasticsearch/reference/current/modules-discovery-gce.html)
-* [Setting up an instance with access scopes](https://cloud.google.com/compute/docs/access/create-enable-service-accounts-for-instances#using)
+* [GCE - Setting up an instance with access scopes](https://cloud.google.com/compute/docs/access/create-enable-service-accounts-for-instances#using)
