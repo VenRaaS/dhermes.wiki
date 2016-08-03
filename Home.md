@@ -1,2 +1,2 @@
 ## Overview
-https://drive.google.com/open?id=0B78KhWqVkVmtNnZidTZLZkdPY2s
+![](https://drive.google.com/uc?id=0B78KhWqVkVmtNnZidTZLZkdPY2s)
