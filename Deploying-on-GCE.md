@@ -25,6 +25,7 @@ conf/logging.yml
 discovery.gce: TRACE      # change log level for detail information
 ```
 
+## Create Instance or Template
 
 ## Refenece
 * [GCE cloud plugin](https://www.elastic.co/guide/en/elasticsearch/plugins/2.3/cloud-gce.html)
