@@ -16,7 +16,7 @@ cloud:
 discovery:
       type: gce
       gce:
-          tags: es
+          tags: es        # filter by GCE tag
 ```
 
 
