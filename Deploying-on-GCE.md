@@ -26,7 +26,7 @@ discovery.gce: TRACE      # change log level for detail information
 ```
 
 ## Create Instance or Template
-* Ensure the following flags are set
+* Ensure flag `compute-rw` is set under API access [scope](https://cloud.google.com/sdk/gcloud/reference/compute/instances/create#--scopes) setting
 
 <img src="https://drive.google.com/uc?id=0B78KhWqVkVmtMGdnakpwdlFJTzA" width=200 />
 
@@ -34,3 +34,4 @@ discovery.gce: TRACE      # change log level for detail information
 ## Refenece
 * [GCE cloud plugin](https://www.elastic.co/guide/en/elasticsearch/plugins/2.3/cloud-gce.html)
 * [GCE Discovery](https://www.elastic.co/guide/en/elasticsearch/reference/current/modules-discovery-gce.html)
+* [Setting up an instance with access scopes](https://cloud.google.com/compute/docs/access/create-enable-service-accounts-for-instances#using)
