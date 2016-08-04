@@ -31,8 +31,9 @@ discovery.gce: TRACE      # change log level for detail information
 
   <img src="https://drive.google.com/uc?id=0B78KhWqVkVmtMGdnakpwdlFJTzA" width=100 />
 
-### Assign Tag for ES ([GCE cloud plugin](https://www.elastic.co/guide/en/elasticsearch/plugins/current/cloud-gce.html)) discovery
-<img src="https://drive.google.com/open?id=0B78KhWqVkVmtclItZHJWaTE0Rk0" />
+### Assign Tag for ES discovery
+* GCE cloud plugin is able to [filter instance by tags](https://www.elastic.co/guide/en/elasticsearch/plugins/current/cloud-gce-usage-discovery-tags.html#cloud-gce-usage-discovery-tags)
+  <img src="https://drive.google.com/uc?id=0B78KhWqVkVmtclItZHJWaTE0Rk0" />
 
 ## Refenece
 * [GCE cloud plugin](https://www.elastic.co/guide/en/elasticsearch/plugins/2.3/cloud-gce.html)
