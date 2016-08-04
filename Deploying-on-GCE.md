@@ -20,9 +20,10 @@ discovery:
           tags: hermes        # filter by GCE tags
 ```
 
+### Altering log level for detail information (optional)
 `conf/logging.yml`
 ```
-discovery.gce: TRACE      # change log level for detail information
+discovery.gce: TRACE
 ```
 
 ## Creating Instance/Template
