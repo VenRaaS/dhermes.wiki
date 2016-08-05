@@ -1,6 +1,9 @@
 ## Concept and Overview
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtVjFTMzYxZkZmLWs)
 
+### Scaling Out/In *Dynamically* in GCE
+![](https://drive.google.com/uc?id=0B78KhWqVkVmtYjd2RjFJNFlzRjg)
+
 ## [Install Cloud GCE plugin](https://www.elastic.co/guide/en/elasticsearch/plugins/2.3/cloud-gce.html)
 ### Installation
 `bin/plugin install cloud-gce`
