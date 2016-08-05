@@ -1,6 +1,7 @@
 ## TOC
-[Concept and Overview](#concept-and-overview)  
-[Install Cloud GCE plugin](#install-cloud-gce-plugin)
+* [Concept and Overview](#concept-and-overview)  
+* [Install Cloud GCE plugin](#install-cloud-gce-plugin)  
+* [Creating Instance/Template](#creating-instancetemplate)
 TODO...
 
 ## Concept and Overview
