@@ -7,7 +7,7 @@
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtVjFTMzYxZkZmLWs)
 
 ### ES Scaling Out/In *Dynamically* in GCE
-![](https://drive.google.com/uc?id=0B78KhWqVkVmtYjd2RjFJNFlzRjg)
+![](https://drive.google.com/uc?id=0B78KhWqVkVmtWldwVzJiczlOSUU)
 
 ### Live Bunch Update
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtNG10RlpVNnk4b1k)
