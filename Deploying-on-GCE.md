@@ -2,7 +2,6 @@
 * [Concept and Overview](#concept-and-overview)  
 * [Install Cloud GCE plugin in ES](#install-cloud-gce-plugin)  
 * [Creating Instance/Template](#creating-instancetemplate)
-TODO...
 
 ## Concept and Overview
 ### Instance group with DHermes
