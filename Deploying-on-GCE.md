@@ -1,6 +1,6 @@
 ## TOC
 * [Concept and Overview](#concept-and-overview)  
-* [Install Cloud GCE plugin](#install-cloud-gce-plugin)  
+* [Install Cloud GCE plugin in ES](#install-cloud-gce-plugin)  
 * [Creating Instance/Template](#creating-instancetemplate)
 TODO...
 
@@ -14,7 +14,7 @@ TODO...
 ### Live Bunch Update
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtNG10RlpVNnk4b1k)
 
-## [Install Cloud GCE plugin](https://www.elastic.co/guide/en/elasticsearch/plugins/2.3/cloud-gce.html)
+## [Install Cloud GCE plugin in ES](https://www.elastic.co/guide/en/elasticsearch/plugins/2.3/cloud-gce.html)
 ### Installation
 `bin/plugin install cloud-gce`
 
