@@ -1,5 +1,6 @@
 ## TOC
-[Instance group with DHermes]
+[Concept and Overview](#concept-and-overview)  
+[Install Cloud GCE plugin](##install-cloud-gce-plugin)
 
 ## Concept and Overview
 ### Instance group with DHermes
