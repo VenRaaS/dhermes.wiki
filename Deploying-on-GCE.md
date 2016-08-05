@@ -1,4 +1,5 @@
 ## Concept and Overview
+### Instance group with DHermes
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtVjFTMzYxZkZmLWs)
 
 ### Scaling Out/In *Dynamically* in GCE
