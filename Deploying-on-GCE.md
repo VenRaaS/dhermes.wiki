@@ -6,7 +6,7 @@
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtYjd2RjFJNFlzRjg)
 
 ### Live Bunch Update
-![](https://drive.google.com/open?id=0B78KhWqVkVmtNG10RlpVNnk4b1k)
+![](https://drive.google.com/uc?id=0B78KhWqVkVmtNG10RlpVNnk4b1k)
 
 ## [Install Cloud GCE plugin](https://www.elastic.co/guide/en/elasticsearch/plugins/2.3/cloud-gce.html)
 ### Installation
