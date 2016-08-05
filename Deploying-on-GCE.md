@@ -1,4 +1,4 @@
-## TOC
+# TOC
 * [Concept and Overview](#concept-and-overview)  
 * [Install Cloud GCE plugin in ES](#install-cloud-gce-plugin-in-es)  
 * [Creating Instance/Template](#creating-instancetemplate)
