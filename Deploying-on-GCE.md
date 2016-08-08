@@ -19,9 +19,9 @@
 
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtcWJtMklNOUw3djQ)
 
-### Live Bunch Update
+### Live Bunch Upgrade
 * index.number_of_replicas: 1
- * scaling out with Upgrade Instance numbers
+ * scaling out a bunch of Upgrade Instances
  * scaling in **One** legacy instance at a time
 
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtNG10RlpVNnk4b1k)
