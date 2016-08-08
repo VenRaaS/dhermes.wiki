@@ -20,9 +20,9 @@
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtcWJtMklNOUw3djQ)
 
 ### Live Bunch Upgrade
-* index.number_of_replicas: 1
- * scaling out a bunch of Upgrade Instances
- * scaling in **One** legacy instance at a time
+* [index.number_of_replicas](https://www.elastic.co/guide/en/elasticsearch/guide/current/_index_settings.html): 1
+ * scaling **out** a bunch of Upgrade Instances
+ * scaling **in One** legacy instance at a time (due to replica factor is One)
 
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtNG10RlpVNnk4b1k)
 
