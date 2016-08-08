@@ -17,7 +17,7 @@
 * [GCE Cloud Plugin](https://www.elastic.co/guide/en/elasticsearch/plugins/current/cloud-gce.html)
 * [Cloud API](https://www.elastic.co/guide/en/elasticsearch/plugins/2.3/cloud-gce-usage-discovery-tips.html#cloud-gce-usage-discovery-tips-permissions)
 
-![](https://drive.google.com/uc?id=0B78KhWqVkVmtWldwVzJiczlOSUU)
+![](https://drive.google.com/uc?id=0B78KhWqVkVmtcWJtMklNOUw3djQ)
 
 ### Live Bunch Update
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtNG10RlpVNnk4b1k)
