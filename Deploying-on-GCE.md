@@ -15,7 +15,7 @@
 
 ### *Dynamically* ES Scaling Out/In in GCE
 * [GCE Cloud Plugin](https://www.elastic.co/guide/en/elasticsearch/plugins/current/cloud-gce.html)
-* Cloud API
+* [Cloud API](https://www.elastic.co/guide/en/elasticsearch/plugins/current/cloud-gce.html)
 
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtWldwVzJiczlOSUU)
 
