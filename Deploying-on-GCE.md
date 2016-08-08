@@ -13,7 +13,10 @@
 ### DHermes under Instance group
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtLU91My1tM2ZYcTQ)
 
-### ES Scaling Out/In *Dynamically* in GCE
+### *Dynamically* ES Scaling Out/In in GCE
+* [GCE Cloud Plugin](https://www.elastic.co/guide/en/elasticsearch/plugins/current/cloud-gce.html)
+* Cloud API
+
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtWldwVzJiczlOSUU)
 
 ### Live Bunch Update
