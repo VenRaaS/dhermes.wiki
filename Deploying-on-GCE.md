@@ -4,6 +4,12 @@
 * [Creating Instance/Template](#creating-instancetemplate)
 
 ## Concept and Overview
+### Hermes with ES Unicast
+* Enable **scaling out/in with Unicast** (reserving IP(s) are required)
+ * Unicast - **pre-defined** list of ES hosts
+
+![](https://drive.google.com/uc?id=0B78KhWqVkVmtSUROY0l4VldiS3c)
+
 ### Instance group with DHermes
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtVjFTMzYxZkZmLWs)
 
