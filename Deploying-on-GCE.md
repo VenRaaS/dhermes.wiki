@@ -11,7 +11,7 @@
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtSUROY0l4VldiS3c)
 
 ### Instance group with DHermes
-![](https://drive.google.com/uc?id=0B78KhWqVkVmtVjFTMzYxZkZmLWs)
+![](https://drive.google.com/uc?id=0B78KhWqVkVmtLU91My1tM2ZYcTQ)
 
 ### ES Scaling Out/In *Dynamically* in GCE
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtWldwVzJiczlOSUU)
