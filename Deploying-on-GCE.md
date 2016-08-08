@@ -20,6 +20,10 @@
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtcWJtMklNOUw3djQ)
 
 ### Live Bunch Update
+* index.number_of_replicas: 1
+ * scaling out with Upgrade Instance numbers
+ * scaling in **One** legacy instance at a time
+
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtNG10RlpVNnk4b1k)
 
 ## [Install Cloud GCE plugin in ES](https://www.elastic.co/guide/en/elasticsearch/plugins/2.3/cloud-gce.html)
@@ -48,7 +52,7 @@ discovery.gce: TRACE
 ```
 
 ## Creating Instance/Template
-### [Setting up GCE default service account with correct access scopes](https://www.elastic.co/guide/en/elasticsearch/plugins/2.3/cloud-gce-usage-discovery-tips.html#cloud-gce-usage-discovery-tips-permissions)
+### [Setting up GCE default service account with **correct access scopes**](https://www.elastic.co/guide/en/elasticsearch/plugins/2.3/cloud-gce-usage-discovery-tips.html#cloud-gce-usage-discovery-tips-permissions)
 * Ensure flag `compute-rw` is set under API access [scopes](https://cloud.google.com/sdk/gcloud/reference/compute/instances/create#--scopes) setting during the [instance creation](https://cloud.google.com/compute/docs/access/create-enable-service-accounts-for-instances#using).
 
   <img src="https://drive.google.com/uc?id=0B78KhWqVkVmtMGdnakpwdlFJTzA" width=100 />
