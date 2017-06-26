@@ -1,9 +1,9 @@
-|Delay (ms) | 100 QPS| 300 QPS |  
+|Delay (ms) | 200 QPS| 300 QPS |  
 |---|---|---|
 | 0  |   |297 | 
 | 300 | 306 | 790 |
-| 600 | 605  | 940  | 
-| 900 | 904  | 1472 |
+| 600 |   | 940  | 
+| 900 |   | 1472 |
 
 * 90% Response time 
 * summary by N QPS * 1000 requests
