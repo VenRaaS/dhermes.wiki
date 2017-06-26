@@ -1,4 +1,4 @@
-|Delay (ms) | 90% Response time (300 QPS) |  
+|Delay (ms) | | 90% Response time (300 QPS) |  
 |---|---|---|
 | 0  |   |297 | 
 | 300 |  | 790 |
