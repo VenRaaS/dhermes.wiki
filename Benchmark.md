@@ -7,4 +7,4 @@
 
 * 90% Response time 
 * summary by N QPS * 1000 requests
-* vCPU * 2 (2.x GHz) with 7.5 gb memory
+* vCPU * 2 (2.x GHz) with 7.5 GB memory
