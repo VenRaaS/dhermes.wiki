@@ -4,5 +4,5 @@
 | 400  |   |
 | 800  |   |
 | 1200  |   |
-
-* 2 vCPU (2.x GHz)
+* QPS = 200
+* under 2 vCPU (2.x GHz) with 7.5 gb memory
