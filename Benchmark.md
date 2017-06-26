@@ -4,5 +4,5 @@
 | 400  |   |
 | 800  |   |
 | 1200  |   |
-* QPS = 200
+* QPS = 200 (1000 times)
 * vCPU * 2 (2.x GHz) with 7.5 gb memory
