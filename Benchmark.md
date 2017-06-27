@@ -1,4 +1,4 @@
-## The Response time (ms) under various delay
+## The Response time (ms) under various back-end delay conditions
 |Delay (ms) | 100 QPS | 200 QPS | 300 QPS |  
 |---|---|---|---|
 | 0  | 102 | | 297 | 
