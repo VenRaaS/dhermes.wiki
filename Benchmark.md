@@ -6,5 +6,7 @@
 | 600 | 605  | 606 | 940  | 
 | 900 | 904  | 905 | 1472 |
 
+![](https://docs.google.com/spreadsheets/d/1_z2RvLP9_LiMJilHzGvJ3JOPV5bqy53Bx7qr2du9FGc/pubchart?oid=588789753&format=image)
+
 * summary by N QPS * 1000 requests
 * vCPU * 2 (2.x GHz) with 7.5 GB memory
