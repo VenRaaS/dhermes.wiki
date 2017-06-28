@@ -1,6 +1,6 @@
-## setMaxTotal() and setDefaultMaxPerRoute() 
+## setMaxTotal() and setDefaultMaxPerRoute()
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtMDAtdXg3bm1mM1U)
-
+* [ref](http://hc.apache.org/httpcomponents-client-4.5.x/tutorial/html/connmgmt.html#d5e393)
 
 ## Reference 
 * [Official site](http://hc.apache.org/httpcomponents-client-4.5.x/index.html)
