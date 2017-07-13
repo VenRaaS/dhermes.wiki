@@ -1,4 +1,5 @@
-## [setMaxTotal()](https://hc.apache.org/httpcomponents-client-ga/httpclient/apidocs/org/apache/http/impl/conn/PoolingHttpClientConnectionManager.html#setMaxTotal(int)) and [setDefaultMaxPerRoute()](https://hc.apache.org/httpcomponents-client-ga/httpclient/apidocs/org/apache/http/impl/conn/PoolingHttpClientConnectionManager.html#getDefaultMaxPerRoute())
+### Pooling Connection Manager
+* [setMaxTotal()](https://hc.apache.org/httpcomponents-client-ga/httpclient/apidocs/org/apache/http/impl/conn/PoolingHttpClientConnectionManager.html#setMaxTotal(int)) and [setDefaultMaxPerRoute()](https://hc.apache.org/httpcomponents-client-ga/httpclient/apidocs/org/apache/http/impl/conn/PoolingHttpClientConnectionManager.html#getDefaultMaxPerRoute())
 
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtMDAtdXg3bm1mM1U)
 
