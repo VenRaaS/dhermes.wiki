@@ -10,7 +10,7 @@ export CATALINA_OPTS="$CATALINA_OPTS -Xms1024m -Xmx1024m"
 <Valve className="org.apache.catalina.valves.AccessLogValve" directory="logs"
        prefix="localhost_access_log" suffix=".txt"
        pattern="%h %l %u %t &quot;%r&quot; %s %b %D"
-       maxDays="30" />
+       maxDays="21" />
 ```
 * %D - Time taken to process the request, in millis
 * maxDays="30" - The maximum number of days rotated access logs will be retained for before being deleted. 
