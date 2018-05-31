@@ -1,7 +1,7 @@
 # TOC
 * [Concept and Overview](#concept-and-overview)  
 * [Install Cloud GCE plugin in ES](#install-cloud-gce-plugin-in-es)  
-* [Configure Instance's Network and Permissions](#creating-instancetemplate)
+* [Configure Permissions and Network of the instance](#configure-permissions-and-network-of-the-instance)
 
 ## Concept and Overview
 ### Hermes with ES Unicast
