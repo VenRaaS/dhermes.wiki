@@ -1,7 +1,7 @@
 # TOC
 * [Concept and Overview](#concept-and-overview)  
 * [Install Cloud GCE plugin in ES](#install-cloud-gce-plugin-in-es)  
-* [Creating & Configure Instance/Template](#creating-instancetemplate)
+* [Configure Instance's Network and Permissions](#creating-instancetemplate)
 
 ## Concept and Overview
 ### Hermes with ES Unicast
@@ -51,7 +51,7 @@ discovery:
 discovery.gce: TRACE
 ```
 
-## Creating & Configure Instance/Template
+## Configure Instance's Network and Permissions
 ### [Setting up GCE default service account with **correct access scopes**](https://www.elastic.co/guide/en/elasticsearch/plugins/2.3/cloud-gce-usage-discovery-tips.html#cloud-gce-usage-discovery-tips-permissions)
 * Ensure flag `compute-rw` is set under API access [scopes](https://cloud.google.com/sdk/gcloud/reference/compute/instances/create#--scopes) setting during the [instance creation](https://cloud.google.com/compute/docs/access/create-enable-service-accounts-for-instances#using).
 
