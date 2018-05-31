@@ -62,7 +62,12 @@ discovery.gce: TRACE
 
   <img src="https://drive.google.com/uc?id=0B78KhWqVkVmtclItZHJWaTE0Rk0" />
 
-* set firewall rule in the identical network (VPC)
+* check the firewall rule (tag) on the identical network (VPC)
+  * firewall rule in default Network
+![](https://drive.google.com/uc?id=1s40_Mkl_3YmarUDNigkiIXXPNAXBG83E)
+
+  * the Network which the instance apply to  
+![](https://drive.google.com/uc?id=1PecB79VgYF28a47rx1UaFUL_vtUFUTER)
 
 ## Refenece
 * [GCE cloud plugin](https://www.elastic.co/guide/en/elasticsearch/plugins/2.3/cloud-gce.html)
