@@ -62,7 +62,7 @@ discovery.gce: TRACE
 
   <img src="https://drive.google.com/uc?id=0B78KhWqVkVmtclItZHJWaTE0Rk0" />
 
-* check the firewall rule (tag) on the identical network (VPC)
+* check the firewall rule (tag) on the **identical** network (VPC)
   * firewall rule in default Network
 ![](https://drive.google.com/uc?id=1s40_Mkl_3YmarUDNigkiIXXPNAXBG83E)
 
