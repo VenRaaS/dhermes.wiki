@@ -62,6 +62,8 @@ discovery.gce: TRACE
 
   <img src="https://drive.google.com/uc?id=0B78KhWqVkVmtclItZHJWaTE0Rk0" />
 
+* set firewall rule in the identical network (VPC)
+
 ## Refenece
 * [GCE cloud plugin](https://www.elastic.co/guide/en/elasticsearch/plugins/2.3/cloud-gce.html)
 * [GCE Discovery](https://www.elastic.co/guide/en/elasticsearch/reference/current/modules-discovery-gce.html)
