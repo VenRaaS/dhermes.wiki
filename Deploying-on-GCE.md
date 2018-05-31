@@ -51,7 +51,7 @@ discovery:
 discovery.gce: TRACE
 ```
 
-## Creating Instance/Template
+## Creating & Configure Instance/Template
 ### [Setting up GCE default service account with **correct access scopes**](https://www.elastic.co/guide/en/elasticsearch/plugins/2.3/cloud-gce-usage-discovery-tips.html#cloud-gce-usage-discovery-tips-permissions)
 * Ensure flag `compute-rw` is set under API access [scopes](https://cloud.google.com/sdk/gcloud/reference/compute/instances/create#--scopes) setting during the [instance creation](https://cloud.google.com/compute/docs/access/create-enable-service-accounts-for-instances#using).
 
