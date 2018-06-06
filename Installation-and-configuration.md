@@ -15,6 +15,10 @@ export CATALINA_OPTS="$CATALINA_OPTS -Xms1024m -Xmx1024m"
 * %D - Time taken to process the request, in millis
 * maxDays="30" - The maximum number of days rotated access logs will be retained for before being deleted. 
 
+### [UMASK](https://tomcat.apache.org/tomcat-8.5-doc/security-howto.html#Non-Tomcat_settings)
+* set `UMASK` properly, e.g. `002`, if the log file will be read by other users.
+* the tomcat default *UMASK* is `027`, read/write only permitted by owner.
+
 ### [Request Dumper Filter](https://tomcat.apache.org/tomcat-8.5-doc/config/filter.html#Request_Dumper_Filter)(optional)
 * The Request Dumper Filter logs parameters/content from the request and response.
 #### CATALINA_BASE/conf/web.xml
