@@ -15,7 +15,7 @@ export CATALINA_OPTS="$CATALINA_OPTS -Xms1024m -Xmx1024m"
 * %D - Time taken to process the request, in millis
 * maxDays="30" - The maximum number of days rotated access logs will be retained for before being deleted. 
 
-### [Request Dumper Filter](https://tomcat.apache.org/tomcat-8.5-doc/config/filter.html#Request_Dumper_Filter)
+### [Request Dumper Filter](https://tomcat.apache.org/tomcat-8.5-doc/config/filter.html#Request_Dumper_Filter)(optional)
 * The Request Dumper Filter logs parameters/content from the request and response.
 #### CATALINA_BASE/conf/web.xml
 ```
@@ -30,7 +30,7 @@ export CATALINA_OPTS="$CATALINA_OPTS -Xms1024m -Xmx1024m"
     <url-pattern>*</url-pattern>
 </filter-mapping>
 ```
-#### CATALINA_BASE/conf/logging.properties
+#### CATALINA_BASE/conf/logging.properties 
 ```
 handlers = ..., 1request-dumper.org.apache.juli.FileHandler
 ...
